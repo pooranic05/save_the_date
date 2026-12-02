@@ -2,7 +2,7 @@
 <html lang="en" data-page="christian">
 <head>
 <meta charset="UTF-8">
-<title>Jestin & Poorani | Christian Wedding</title>
+<title>Jestin & Poorani | Kerala Wedding</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Poppins:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet">
@@ -159,7 +159,14 @@
     .hero-photo{ width:200px; height:200px; }
   }
 </style>
-<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="../theme.css">
+<script>
+/* always open at the top of the page */
+try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(e){}
+window.scrollTo(0,0);
+window.addEventListener('pageshow',function(){ window.scrollTo(0,0); });
+window.addEventListener('load',function(){ window.scrollTo(0,0); setTimeout(function(){ window.scrollTo(0,0); },60); });
+</script>
 </head>
 <body>
 
@@ -173,9 +180,9 @@
 
   <header class="hero">
     <div class="hero-photo reveal">
-      <img src="d89381a9-e6a9-4b5e-9f76-3facca8dae1c.jpg" alt="Jestin and Poorani illustrated as a bride and groom in Christian wedding attire">
+      <img src="../d89381a9-e6a9-4b5e-9f76-3facca8dae1c.jpg" alt="Jestin and Poorani illustrated as a bride and groom in Kerala wedding attire">
     </div>
-    <div class="eyebrow reveal">Christian Wedding</div>
+    <div class="eyebrow reveal">Kerala Wedding</div>
     <h1 class="names-hero reveal">Jestin <span class="amp">&amp;</span> Poorani</h1>
     <div class="tagline reveal">A morning of sacred vows and quiet blessings</div>
 
@@ -252,11 +259,6 @@
     </div>
   </section>
 
-  <div class="cross-link">
-    <p class="reveal">Also joining our Hindu wedding celebrations?</p>
-    <a class="reveal" href="hindu.html">🪔 View Hindu Wedding Invitation</a>
-  </div>
-
   <footer>
     <div class="footer-names reveal">Jestin &amp; Poorani</div>
     <div class="reveal">We look forward to celebrating with you.</div>
@@ -269,7 +271,7 @@
 <button class="music-btn paused" id="musicBtn" onclick="toggleMusic()">
   <div class="bars" id="musicBars"><span></span><span></span><span></span></div>
 </button>
-<audio id="bgAudio" src="mundhinam.mp3" loop preload="auto"></audio>
+<audio id="bgAudio" src="../mundhinam.mp3" loop preload="auto"></audio>
 
 <script>
 function revealOnScroll(){
@@ -334,23 +336,23 @@ function downloadIcs(){
     'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Jestin and Poorani//Wedding//EN',
     'BEGIN:VEVENT','UID:christian-ceremony-poorani-jestin@savethedate',
     'DTSTART:20270102T040000Z','DTEND:20270102T060000Z',
-    'SUMMARY:Jestin & Poorani - Christian Wedding Ceremony',
+    'SUMMARY:Jestin & Poorani - Kerala Wedding Ceremony',
     'LOCATION:St. Thomas Malankara Catholic Church\\, Chuvanamannu\\, Thrissur\\, Kerala\\, India',
     'DESCRIPTION:Wedding ceremony.','END:VEVENT',
     'BEGIN:VEVENT','UID:christian-reception-poorani-jestin@savethedate',
     'DTSTART:20270102T063000Z','DTEND:20270102T090000Z',
-    'SUMMARY:Jestin & Poorani - Christian Wedding Reception',
+    'SUMMARY:Jestin & Poorani - Kerala Wedding Reception',
     'LOCATION:Dream City Convention Center\\, Thrissur\\, Kerala\\, India',
     'DESCRIPTION:Wedding reception.','END:VEVENT','END:VCALENDAR'
   ].join('\r\n');
   const blob = new Blob([ics], {type:'text/calendar'});
   const url = URL.createObjectURL(blob);
-  const a = document.createElement('a'); a.href = url; a.download = 'Jestin-Poorani-Christian-Wedding.ics';
+  const a = document.createElement('a'); a.href = url; a.download = 'Jestin-Poorani-Kerala-Wedding.ics';
   document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
 }
 
 function sharePage(){
-  const shareData = { title: 'Jestin & Poorani — Christian Wedding', text: "You're invited to Jestin & Poorani's Christian wedding ceremony!", url: window.location.href };
+  const shareData = { title: 'Jestin & Poorani — Kerala Wedding', text: "You're invited to Jestin & Poorani's Kerala wedding ceremony!", url: window.location.href };
   if(navigator.share){ navigator.share(shareData).catch(()=>{}); }
   else{ navigator.clipboard.writeText(shareData.url).then(()=>alert('Link copied to clipboard!')).catch(()=>prompt('Copy this link:', shareData.url)); }
 }
@@ -425,6 +427,6 @@ window.addEventListener('pagehide', saveMusicState);
 document.addEventListener('visibilitychange', ()=>{ if(document.hidden) saveMusicState(); });
 tryAutoplayMusic();
 </script>
-<script src="theme.js"></script>
+<script src="../theme.js"></script>
 </body>
 </html>
